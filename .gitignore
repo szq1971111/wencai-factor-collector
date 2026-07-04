@@ -1,0 +1,16 @@
+# 12306 ticket bot build artifacts
+exe_ok/
+exe_output/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.exe
+*.bat
+*.png
+*.csv
+*.xlsx
+*.json
+.DS_Store
+.env
+bailian_key.txt
